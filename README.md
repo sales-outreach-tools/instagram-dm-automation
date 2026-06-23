@@ -41,6 +41,8 @@ Here's what natural sending looks like, most of which the right tool manages for
 
 Pick a tool that does these by default and account health mostly takes care of itself. That's the whole reason paced sending is worth paying for.
 
+![image](https://github.com/sales-outreach-tools/instagram-dm-automation/blob/main/instagram_is_massive_as_marketing_platform_with_2b_monthly_users.png)
+
 ## How to automate the first touch the right way
 
 Here's the part that matters in practice.
@@ -58,6 +60,8 @@ Here's the part that matters in practice.
 Once you're sending paced messages to a tight list and tracking who's been contacted, doing it by hand is just data entry. That's the job worth handing off: building the list, picking the channel, running the opener, and keeping one clean record per contact so nobody gets messaged twice.
 
 [DM Faster](https://dmfaster.com/sign-up/enterprise-trial) is one option built for the B2B version of this. Instead of only scraping followers, its company setup lets you search a database by country, industry, and financials, then find Instagram, Facebook, and LinkedIn targets for those companies and run the first touch from one workspace. The two features that line up with everything above are human-paced sending with a visible history, and automatic skipping of companies you've already contacted. It handles the opener; your team handles the replies. Contacted leads are the easy to manage and keep track of in the platform pipeline.
+
+![image](https://github.com/sales-outreach-tools/instagram-dm-automation/blob/main/cold_outreach_lead_pipeline_management_instagram_tool_dmfaster.png)
 
 I'll put my own cards on the table here. I run online marketing alongside a couple of ecommerce stores, and finding new clients has been our hardest problem for years. I'd tried other outreach tools before this one and none of them moved the needle. DM Faster got recommended to me, and I haven't gone shopping for an Instagram automationa alternative since. What actually won me over wasn't a flashy feature. It's that I can keep my client lists organized in one place and choose which channel each campaign runs on. That control is where the qualified leads have come from for us, and it's the reason I keep paying for it.
 
