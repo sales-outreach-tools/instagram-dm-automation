@@ -2,7 +2,7 @@
 
 **Instagram DM automation works well when the tool is built to send like a human rather than a machine.** This is the practical version: what's allowed, how the right setup keeps your account healthy, and where a tool earns its place.
 
--
+![image](https://github.com/sales-outreach-tools/instagram-dm-automation/blob/main/cold_outreach_automation_for_instagram_tool_dm_faster.png)
 
 If you run outbound on Instagram, you've probably hit the same wall everyone does:
 
